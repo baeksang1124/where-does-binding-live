@@ -3,6 +3,8 @@
 Code for **"Where Does Binding Live? From UNet Cross-Attention Heads to the MM-DiT Text Stream"**
 (ACCV 2026).
 
+**Project page:** https://baeksang1124.github.io/where-does-binding-live/
+
 **Sangyeol Baek, Suan Lee** — School of Computer Science, Semyung University
 
 The paper asks *which internal components of a text-to-image diffusion model are causal handles for attribute–object
