@@ -119,3 +119,13 @@
     }
   });
 })();
+
+(() => {
+  'use strict';
+  const figs = [...document.querySelectorAll('.deck-fig')];
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add('play'); io.unobserve(e.target); }
+  }, { threshold: 0.3 });
+  for (const f of figs) io.observe(f);
+})();
