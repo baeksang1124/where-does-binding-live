@@ -1,9 +1,11 @@
 # Where Does Binding Live?
 
 Code for **"Where Does Binding Live? From UNet Cross-Attention Heads to the MM-DiT Text Stream"**
-(ACCV 2026).
+(ACCV 2026, Oral).
 
 **Project page:** https://baeksang1124.github.io/where-does-binding-live/
+
+**Published paper (CVF Open Access):** [Paper page](https://openaccess.thecvf.com/content/ACCV2026/html/Baek_Where_Does_Binding_Live_From_UNet_Cross-Attention_Heads_to_the_ACCV_2026_paper.html) · [PDF](https://openaccess.thecvf.com/content/ACCV2026/papers/Baek_Where_Does_Binding_Live_From_UNet_Cross-Attention_Heads_to_the_ACCV_2026_paper.pdf) · [Supplementary](https://openaccess.thecvf.com/content/ACCV2026/supplemental/Baek_Where_Does_Binding_ACCV_2026_supplemental.pdf) · pp. 589–604
 
 **Sangyeol Baek, Suan Lee** — School of Computer Science, Semyung University
 
@@ -130,7 +132,10 @@ The figure script `scripts/figures/cr_figures.py`, `scripts/05_followup_controls
   title     = {Where Does Binding Live? From {UNet} Cross-Attention Heads to the {MM-DiT} Text Stream},
   author    = {Baek, Sangyeol and Lee, Suan},
   booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
-  year      = {2026}
+  month     = {December},
+  year      = {2026},
+  pages     = {589--604},
+  url       = {https://openaccess.thecvf.com/content/ACCV2026/html/Baek_Where_Does_Binding_Live_From_UNet_Cross-Attention_Heads_to_the_ACCV_2026_paper.html}
 }
 ```
 
